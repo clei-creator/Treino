@@ -3705,43 +3705,6 @@
   ],
   "pull": [
     {
-      "data": "2026-12-10",
-      "tipo": "pull",
-      "ciclo": "Ciclo 2 · Set–Dez 2026",
-      "bloco": "B",
-      "exercicios": [],
-      "extras": [
-        {
-          "nome": "Corrida até a academia",
-          "duracaoMin": "6",
-          "distanciaKm": "",
-          "obs": "6 min de corrida efetiva.",
-          "substituido": false
-        },
-        {
-          "nome": "Calistenia: barra assistida",
-          "duracaoMin": "8",
-          "distanciaKm": "",
-          "obs": "",
-          "substituido": false
-        },
-        {
-          "nome": "Corrida de volta",
-          "duracaoMin": "6",
-          "distanciaKm": "",
-          "obs": "",
-          "substituido": false
-        },
-        {
-          "nome": "Escada",
-          "duracaoMin": "6",
-          "distanciaKm": "",
-          "obs": "Subiu 13 andares.",
-          "substituido": false
-        }
-      ]
-    },
-    {
       "data": "2026-11-15",
       "tipo": "pull",
       "ciclo": "Ciclo 2 · Set–Dez 2026",
@@ -6446,5 +6409,5 @@
       "supino-declinado": "Amarela / 10"
     }
   },
-  "at": "2026-12-10T12:13:44.310Z"
+  "at": "2026-12-10T12:16:48.517Z"
 }
