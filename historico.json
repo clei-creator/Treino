@@ -190,6 +190,15 @@
             }
           ]
         }
+      ],
+      "extras": [
+        {
+          "nome": "Corrida Exteira",
+          "duracaoMin": "20",
+          "distanciaKm": "2.17",
+          "obs": "De leve, correndo e caminhando. Assistindo Aula da OAB.",
+          "substituido": false
+        }
       ]
     },
     {
@@ -6601,5 +6610,5 @@
       "supino-declinado": "Amarela / 10"
     }
   },
-  "at": "2026-12-13T14:01:00.588Z"
+  "at": "2026-12-13T14:22:39.351Z"
 }
