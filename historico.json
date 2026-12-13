@@ -43,6 +43,15 @@
               "rir": "2",
               "duracao": 69,
               "descanso": 124
+            },
+            {
+              "serie": 2,
+              "kg": "35",
+              "reps": "15",
+              "obs": "",
+              "rir": "2",
+              "duracao": 70,
+              "descanso": 3627
             }
           ]
         },
@@ -6610,5 +6619,5 @@
       "supino-declinado": "Amarela / 10"
     }
   },
-  "at": "2026-12-13T14:22:39.351Z"
+  "at": "2026-12-13T14:22:48.607Z"
 }
