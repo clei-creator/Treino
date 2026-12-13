@@ -117,6 +117,30 @@
               "descanso": 91
             }
           ]
+        },
+        {
+          "exercicioId": "face-pull",
+          "nome": "Face Pulls — Polia Alta",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "25",
+              "reps": "10",
+              "obs": "",
+              "rir": "1",
+              "duracao": 88,
+              "descanso": 91
+            },
+            {
+              "serie": 2,
+              "kg": "25",
+              "reps": "20",
+              "obs": "",
+              "rir": "1",
+              "duracao": 72,
+              "descanso": 101
+            }
+          ]
         }
       ]
     },
@@ -6529,5 +6553,5 @@
       "supino-declinado": "Amarela / 10"
     }
   },
-  "at": "2026-12-13T13:43:45.293Z"
+  "at": "2026-12-13T13:50:13.969Z"
 }
