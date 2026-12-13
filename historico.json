@@ -1,6 +1,39 @@
 {
   "push": [
     {
+      "data": "2026-12-13",
+      "tipo": "push",
+      "ciclo": "Ciclo 2 · Set–Dez 2026",
+      "bloco": "Deload",
+      "academia": "Smart Fit Midway",
+      "exercicios": [
+        {
+          "exercicioId": "supino-reto",
+          "nome": "Supino Reto na Máquina",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "52.5",
+              "reps": "18",
+              "obs": "",
+              "rir": "1",
+              "duracao": 75,
+              "descanso": 120
+            },
+            {
+              "serie": 2,
+              "kg": "52.5",
+              "reps": "18",
+              "obs": "",
+              "rir": "1",
+              "duracao": 49,
+              "descanso": 120
+            }
+          ]
+        }
+      ]
+    },
+    {
       "data": "2026-11-20",
       "tipo": "push",
       "ciclo": "Ciclo 2 · Set–Dez 2026",
@@ -6409,5 +6442,5 @@
       "supino-declinado": "Amarela / 10"
     }
   },
-  "at": "2026-12-10T12:16:48.517Z"
+  "at": "2026-12-13T13:17:21.689Z"
 }
