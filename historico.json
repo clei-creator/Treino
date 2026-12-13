@@ -69,6 +69,30 @@
               "descanso": 121
             }
           ]
+        },
+        {
+          "exercicioId": "crossover",
+          "nome": "Crossover — Polia Alta",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "10",
+              "reps": "20",
+              "obs": "",
+              "rir": "0",
+              "duracao": 44,
+              "descanso": 91
+            },
+            {
+              "serie": 2,
+              "kg": "10",
+              "reps": "20",
+              "obs": "",
+              "rir": "0",
+              "duracao": 99,
+              "descanso": 97
+            }
+          ]
         }
       ]
     },
@@ -6481,5 +6505,5 @@
       "supino-declinado": "Amarela / 10"
     }
   },
-  "at": "2026-12-13T13:30:20.525Z"
+  "at": "2026-12-13T13:38:31.803Z"
 }
