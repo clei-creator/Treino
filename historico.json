@@ -4116,6 +4116,39 @@
   ],
   "pull": [
     {
+      "data": "2026-12-19",
+      "tipo": "pull",
+      "ciclo": "—",
+      "bloco": "—",
+      "academia": "Smart Fit Prudente",
+      "exercicios": [
+        {
+          "exercicioId": "puxada-alta",
+          "nome": "Puxada Alta na Máquina",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "50",
+              "reps": "15",
+              "obs": "",
+              "rir": "1",
+              "duracao": 85,
+              "descanso": 198
+            },
+            {
+              "serie": 2,
+              "kg": "50",
+              "reps": "15",
+              "obs": "",
+              "rir": "1",
+              "duracao": 5,
+              "descanso": 28
+            }
+          ]
+        }
+      ]
+    },
+    {
       "data": "2026-11-15",
       "tipo": "pull",
       "ciclo": "Ciclo 2 · Set–Dez 2026",
@@ -6820,5 +6853,5 @@
       "supino-declinado": "Amarela / 10"
     }
   },
-  "at": "2026-12-19T14:22:13.519Z"
+  "at": "2026-12-19T14:28:00.395Z"
 }
