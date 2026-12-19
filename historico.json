@@ -123,6 +123,45 @@
               "descanso": 91
             }
           ]
+        },
+        {
+          "exercicioId": "elevacao-lateral",
+          "nome": "Elevação Lateral (Halteres)",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "8",
+              "reps": "15",
+              "obs": "",
+              "rir": "1",
+              "duracao": 40,
+              "descanso": 121
+            },
+            {
+              "serie": 2,
+              "kg": "8",
+              "reps": "17",
+              "obs": "",
+              "rir": "1",
+              "duracao": 52,
+              "descanso": 355
+            }
+          ]
+        },
+        {
+          "exercicioId": "triceps-polia",
+          "nome": "Tríceps na Polia — Corda",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "25",
+              "reps": "12",
+              "obs": "",
+              "rir": "3+",
+              "duracao": 60,
+              "descanso": 60
+            }
+          ]
         }
       ]
     },
@@ -6745,5 +6784,5 @@
       "supino-declinado": "Amarela / 10"
     }
   },
-  "at": "2026-12-19T14:12:14.887Z"
+  "at": "2026-12-19T14:21:59.465Z"
 }
