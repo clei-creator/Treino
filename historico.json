@@ -199,6 +199,15 @@
             }
           ]
         }
+      ],
+      "extras": [
+        {
+          "nome": "Esteira",
+          "duracaoMin": "6",
+          "distanciaKm": ".95",
+          "obs": "",
+          "substituido": false
+        }
       ]
     },
     {
@@ -6853,5 +6862,5 @@
       "supino-declinado": "Amarela / 10"
     }
   },
-  "at": "2026-12-19T14:28:00.395Z"
+  "at": "2026-12-19T14:39:07.482Z"
 }
