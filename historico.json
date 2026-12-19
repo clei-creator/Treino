@@ -30,6 +30,75 @@
               "descanso": 120
             }
           ]
+        },
+        {
+          "exercicioId": "supino-inclinado",
+          "nome": "Supino Inclinado na Máquina",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "25",
+              "reps": "12",
+              "obs": "Maquina amarela Pridente ",
+              "rir": "0",
+              "duracao": 96,
+              "descanso": 121
+            }
+          ]
+        },
+        {
+          "exercicioId": "remada-sentada",
+          "nome": "Remada Sentada na Máquina",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "42.5",
+              "reps": "12",
+              "obs": "",
+              "rir": "2",
+              "duracao": 51,
+              "descanso": 123
+            }
+          ]
+        },
+        {
+          "exercicioId": "crossover",
+          "nome": "Crossover — Polia Alta",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "11.25",
+              "reps": "15",
+              "obs": "",
+              "rir": "2",
+              "duracao": 73,
+              "descanso": 91
+            }
+          ]
+        },
+        {
+          "exercicioId": "supino-declinado",
+          "nome": "Supino Declinado na Máquina",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "30",
+              "reps": "15",
+              "obs": "",
+              "rir": "1",
+              "duracao": 48,
+              "descanso": 91
+            },
+            {
+              "serie": 2,
+              "kg": "35",
+              "reps": "12",
+              "obs": "",
+              "rir": "1",
+              "duracao": 62,
+              "descanso": 91
+            }
+          ]
         }
       ]
     },
@@ -6652,5 +6721,5 @@
       "supino-declinado": "Amarela / 10"
     }
   },
-  "at": "2026-12-19T13:40:56.130Z"
+  "at": "2026-12-19T14:06:02.405Z"
 }
