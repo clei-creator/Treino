@@ -1,6 +1,39 @@
 {
   "push": [
     {
+      "data": "2026-12-19",
+      "tipo": "push",
+      "ciclo": "—",
+      "bloco": "—",
+      "academia": "Smart Fit Prudente",
+      "exercicios": [
+        {
+          "exercicioId": "supino-reto",
+          "nome": "Supino Reto na Máquina",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "35",
+              "reps": "15",
+              "obs": "",
+              "rir": "2",
+              "duracao": 74,
+              "descanso": 120
+            },
+            {
+              "serie": 2,
+              "kg": "50",
+              "reps": "12",
+              "obs": "",
+              "rir": "0",
+              "duracao": 63,
+              "descanso": 120
+            }
+          ]
+        }
+      ]
+    },
+    {
       "data": "2026-12-13",
       "tipo": "push",
       "ciclo": "Ciclo 2 · Set–Dez 2026",
@@ -6619,5 +6652,5 @@
       "supino-declinado": "Amarela / 10"
     }
   },
-  "at": "2026-12-13T14:22:48.607Z"
+  "at": "2026-12-19T13:40:56.130Z"
 }
