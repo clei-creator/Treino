@@ -43,6 +43,15 @@
               "rir": "0",
               "duracao": 96,
               "descanso": 121
+            },
+            {
+              "serie": 2,
+              "kg": "25",
+              "reps": "12",
+              "obs": "",
+              "rir": "0",
+              "duracao": 74,
+              "descanso": 2175
             }
           ]
         },
@@ -73,6 +82,15 @@
               "rir": "2",
               "duracao": 73,
               "descanso": 91
+            },
+            {
+              "serie": 2,
+              "kg": "13.75",
+              "reps": "15",
+              "obs": "",
+              "rir": "0",
+              "duracao": 57,
+              "descanso": 1412
             }
           ]
         },
@@ -6784,5 +6802,5 @@
       "supino-declinado": "Amarela / 10"
     }
   },
-  "at": "2026-12-19T14:21:59.465Z"
+  "at": "2026-12-19T14:22:05.486Z"
 }
