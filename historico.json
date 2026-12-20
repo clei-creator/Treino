@@ -4202,6 +4202,30 @@
               "descanso": 153
             }
           ]
+        },
+        {
+          "exercicioId": "flexora",
+          "nome": "Cadeira Flexora",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "42.5",
+              "reps": "15",
+              "obs": "",
+              "rir": "0",
+              "duracao": 1,
+              "descanso": 109
+            },
+            {
+              "serie": 2,
+              "kg": "32.5",
+              "reps": "20",
+              "obs": "",
+              "rir": "0",
+              "duracao": 64,
+              "descanso": 119
+            }
+          ]
         }
       ]
     },
@@ -6943,5 +6967,5 @@
       "supino-declinado": "Amarela / 10"
     }
   },
-  "at": "2026-12-20T14:23:31.485Z"
+  "at": "2026-12-20T14:30:10.444Z"
 }
