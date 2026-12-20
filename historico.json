@@ -4289,6 +4289,30 @@
               "descanso": 131
             }
           ]
+        },
+        {
+          "exercicioId": "panturrilha",
+          "nome": "Panturrilha em Pé",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "30",
+              "reps": "20",
+              "obs": "",
+              "rir": "2",
+              "duracao": 13,
+              "descanso": 45
+            },
+            {
+              "serie": 2,
+              "kg": "32.5",
+              "reps": "20",
+              "obs": "",
+              "rir": "1",
+              "duracao": 91,
+              "descanso": 71
+            }
+          ]
         }
       ]
     },
@@ -7014,7 +7038,8 @@
       "supino-reto": "20 / 6 / contrair escapulas",
       "crossover": "61 / 2",
       "supino-declinado": "24 / 7 / pernas e abd contraídos ",
-      "face-pull": "62 / 4"
+      "face-pull": "62 / 4",
+      "panturrilha": "07 / "
     },
     "Smart Fit Prudente": {
       "puxada-alta": "3 / 8",
@@ -7030,5 +7055,5 @@
       "supino-declinado": "Amarela / 10"
     }
   },
-  "at": "2026-12-20T14:51:22.661Z"
+  "at": "2026-12-20T14:55:14.405Z"
 }
