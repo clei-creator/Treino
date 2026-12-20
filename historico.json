@@ -4125,6 +4125,39 @@
   ],
   "pull": [
     {
+      "data": "2026-12-20",
+      "tipo": "pull",
+      "ciclo": "—",
+      "bloco": "—",
+      "academia": "Smart Fit Midway",
+      "exercicios": [
+        {
+          "exercicioId": "puxada-alta",
+          "nome": "Puxada Alta na Máquina",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "50",
+              "reps": "15",
+              "obs": "",
+              "rir": "3+",
+              "duracao": 82,
+              "descanso": 120
+            },
+            {
+              "serie": 2,
+              "kg": "62.5",
+              "reps": "15",
+              "obs": "Ok",
+              "rir": "2",
+              "duracao": 69,
+              "descanso": 121
+            }
+          ]
+        }
+      ]
+    },
+    {
       "data": "2026-12-19",
       "tipo": "pull",
       "ciclo": "—",
@@ -6862,5 +6895,5 @@
       "supino-declinado": "Amarela / 10"
     }
   },
-  "at": "2026-12-19T14:39:07.482Z"
+  "at": "2026-12-20T14:07:10.178Z"
 }
