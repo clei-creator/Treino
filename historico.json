@@ -4178,6 +4178,30 @@
               "descanso": 120
             }
           ]
+        },
+        {
+          "exercicioId": "leg-press",
+          "nome": "Leg Press 45°",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "120",
+              "reps": "15",
+              "obs": "",
+              "rir": "2",
+              "duracao": 130,
+              "descanso": 159
+            },
+            {
+              "serie": 2,
+              "kg": "120",
+              "reps": "15",
+              "obs": "",
+              "rir": "2",
+              "duracao": 83,
+              "descanso": 153
+            }
+          ]
         }
       ]
     },
@@ -6919,5 +6943,5 @@
       "supino-declinado": "Amarela / 10"
     }
   },
-  "at": "2026-12-20T14:13:36.716Z"
+  "at": "2026-12-20T14:23:31.485Z"
 }
