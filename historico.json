@@ -4250,6 +4250,45 @@
               "descanso": 246
             }
           ]
+        },
+        {
+          "exercicioId": "hiperextensao",
+          "nome": "Hiperextensão Lombar 45°",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "0",
+              "reps": "15",
+              "obs": "",
+              "rir": null,
+              "duracao": 68,
+              "descanso": 91
+            }
+          ]
+        },
+        {
+          "exercicioId": "rosca",
+          "nome": "Rosca — Pegada Neutra",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "17.5",
+              "reps": "15",
+              "obs": "",
+              "rir": "2",
+              "duracao": 50,
+              "descanso": 61
+            },
+            {
+              "serie": 2,
+              "kg": "17.5",
+              "reps": "15",
+              "obs": "",
+              "rir": "2",
+              "duracao": 71,
+              "descanso": 131
+            }
+          ]
         }
       ]
     },
@@ -6991,5 +7030,5 @@
       "supino-declinado": "Amarela / 10"
     }
   },
-  "at": "2026-12-20T14:40:44.717Z"
+  "at": "2026-12-20T14:51:22.661Z"
 }
