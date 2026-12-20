@@ -4154,6 +4154,30 @@
               "descanso": 121
             }
           ]
+        },
+        {
+          "exercicioId": "supino-inclinado",
+          "nome": "Supino Inclinado na Máquina",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "22.5",
+              "reps": "15",
+              "obs": "",
+              "rir": "2",
+              "duracao": 80,
+              "descanso": 121
+            },
+            {
+              "serie": 2,
+              "kg": "30",
+              "reps": "15",
+              "obs": "Ok",
+              "rir": "2",
+              "duracao": 64,
+              "descanso": 120
+            }
+          ]
         }
       ]
     },
@@ -6895,5 +6919,5 @@
       "supino-declinado": "Amarela / 10"
     }
   },
-  "at": "2026-12-20T14:07:10.178Z"
+  "at": "2026-12-20T14:13:36.716Z"
 }
