@@ -60,6 +60,45 @@
               "descanso": 120
             }
           ]
+        },
+        {
+          "exercicioId": "crossover",
+          "nome": "Crossover — Polia Alta",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "13.75",
+              "reps": "15",
+              "obs": "",
+              "rir": null,
+              "duracao": 93,
+              "descanso": 90
+            }
+          ]
+        },
+        {
+          "exercicioId": "supino-declinado",
+          "nome": "Supino Declinado na Máquina",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "30",
+              "reps": "15",
+              "obs": "",
+              "rir": "1",
+              "duracao": 57,
+              "descanso": 90
+            },
+            {
+              "serie": 2,
+              "kg": "30",
+              "reps": "15",
+              "obs": "",
+              "rir": "0",
+              "duracao": 45,
+              "descanso": 92
+            }
+          ]
         }
       ]
     },
@@ -7127,5 +7166,5 @@
       "supino-declinado": "Amarela / 10"
     }
   },
-  "at": "2026-12-24T15:03:57.379Z"
+  "at": "2026-12-24T15:15:36.307Z"
 }
