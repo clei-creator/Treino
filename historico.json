@@ -147,6 +147,30 @@
               "descanso": 91
             }
           ]
+        },
+        {
+          "exercicioId": "triceps-polia",
+          "nome": "Tríceps na Polia — Corda",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "27",
+              "reps": "15",
+              "obs": "",
+              "rir": "0",
+              "duracao": 17,
+              "descanso": 60
+            },
+            {
+              "serie": 2,
+              "kg": "27",
+              "reps": "15",
+              "obs": "Pesou",
+              "rir": "0",
+              "duracao": 91,
+              "descanso": 61
+            }
+          ]
         }
       ]
     },
@@ -7214,5 +7238,5 @@
       "supino-declinado": "Amarela / 10"
     }
   },
-  "at": "2026-12-24T15:27:16.017Z"
+  "at": "2026-12-24T15:33:14.253Z"
 }
