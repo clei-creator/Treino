@@ -1,6 +1,69 @@
 {
   "push": [
     {
+      "data": "2026-12-24",
+      "tipo": "push",
+      "ciclo": "—",
+      "bloco": "—",
+      "academia": "Smart Fit Prudente",
+      "exercicios": [
+        {
+          "exercicioId": "supino-reto",
+          "nome": "Supino Reto na Máquina",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "42.5",
+              "reps": "15",
+              "obs": "",
+              "rir": "2",
+              "duracao": 81,
+              "descanso": 120
+            }
+          ]
+        },
+        {
+          "exercicioId": "supino-inclinado",
+          "nome": "Supino Inclinado na Máquina",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "15",
+              "reps": "15",
+              "obs": "",
+              "rir": "0",
+              "duracao": 68,
+              "descanso": 121
+            }
+          ]
+        },
+        {
+          "exercicioId": "remada-sentada",
+          "nome": "Remada Sentada na Máquina",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "40",
+              "reps": "15",
+              "obs": "",
+              "rir": "1",
+              "duracao": 75,
+              "descanso": 121
+            },
+            {
+              "serie": 2,
+              "kg": "45",
+              "reps": "15",
+              "obs": "",
+              "rir": "1",
+              "duracao": 60,
+              "descanso": 120
+            }
+          ]
+        }
+      ]
+    },
+    {
       "data": "2026-12-19",
       "tipo": "push",
       "ciclo": "—",
@@ -7064,5 +7127,5 @@
       "supino-declinado": "Amarela / 10"
     }
   },
-  "at": "2026-12-20T15:11:16.812Z"
+  "at": "2026-12-24T15:03:57.379Z"
 }
