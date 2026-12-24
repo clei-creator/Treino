@@ -172,6 +172,15 @@
             }
           ]
         }
+      ],
+      "extras": [
+        {
+          "nome": "Corrida esteira",
+          "duracaoMin": "9",
+          "distanciaKm": "1.76",
+          "obs": "",
+          "substituido": false
+        }
       ]
     },
     {
@@ -7238,5 +7247,5 @@
       "supino-declinado": "Amarela / 10"
     }
   },
-  "at": "2026-12-24T15:33:14.253Z"
+  "at": "2026-12-24T15:44:59.114Z"
 }
