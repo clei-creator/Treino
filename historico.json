@@ -123,6 +123,21 @@
               "descanso": 91
             }
           ]
+        },
+        {
+          "exercicioId": "elevacao-lateral",
+          "nome": "Elevação Lateral (Halteres)",
+          "series": [
+            {
+              "serie": 1,
+              "kg": "9",
+              "reps": "20",
+              "obs": "",
+              "rir": "0",
+              "duracao": 49,
+              "descanso": 121
+            }
+          ]
         }
       ]
     },
@@ -7190,5 +7205,5 @@
       "supino-declinado": "Amarela / 10"
     }
   },
-  "at": "2026-12-24T15:21:44.697Z"
+  "at": "2026-12-24T15:26:18.904Z"
 }
